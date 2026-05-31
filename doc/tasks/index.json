@@ -1,0 +1,65 @@
+{
+  "version": "0.1",
+  "design_docs": [
+    "doc/proposal.md",
+    "doc/high-level-design.md"
+  ],
+  "notes": "high-level-design.md is the authoritative detailed-design equivalent for this phase.",
+  "product_decisions": {
+    "detailed_design": "Use doc/high-level-design.md as detailed design.",
+    "public_llm_api": true,
+    "api_keys": "Provided later by owner; use environment variables only.",
+    "dataset": "Agent-authored fictional e-commerce dataset per doc/tasks/DATASET.md",
+    "web_framework": "None mandated; demo-quality Web UI acceptable."
+  },
+  "tasks": [
+    {
+      "id": "T01",
+      "module": "M7",
+      "file": "doc/tasks/T01-m7-foundation.md",
+      "depends_on": []
+    },
+    {
+      "id": "T02",
+      "module": "M2",
+      "file": "doc/tasks/T02-m2-session.md",
+      "depends_on": ["T01"]
+    },
+    {
+      "id": "T03",
+      "module": "M5",
+      "file": "doc/tasks/T03-m5-knowledge.md",
+      "depends_on": ["T01"]
+    },
+    {
+      "id": "T04",
+      "module": "M3",
+      "file": "doc/tasks/T04-m3-orchestration.md",
+      "depends_on": ["T02", "T03"]
+    },
+    {
+      "id": "T05",
+      "module": "M6",
+      "file": "doc/tasks/T05-m6-insufficient.md",
+      "depends_on": ["T03", "T04"]
+    },
+    {
+      "id": "T06",
+      "module": "M4",
+      "file": "doc/tasks/T06-m4-generation.md",
+      "depends_on": ["T03", "T04", "T05"]
+    },
+    {
+      "id": "T07",
+      "module": "M1",
+      "file": "doc/tasks/T07-m1-web.md",
+      "depends_on": ["T02", "T06"]
+    },
+    {
+      "id": "T08",
+      "module": "integration",
+      "file": "doc/tasks/T08-integration.md",
+      "depends_on": ["T01", "T02", "T03", "T04", "T05", "T06", "T07"]
+    }
+  ]
+}

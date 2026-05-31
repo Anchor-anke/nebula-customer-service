@@ -1,0 +1,14 @@
+{
+  "version": "1",
+  "updated_at": "2026-05-15T00:00:00Z",
+  "tasks": {
+    "T01": { "module": "M7", "status": "done", "pytest": "ok", "mypy": "ok", "ruff": "ok", "notes": "Foundation" },
+    "T02": { "module": "M2", "status": "done", "pytest": "ok", "mypy": "ok", "ruff": "ok", "notes": "Session" },
+    "T03": { "module": "M5", "status": "done", "pytest": "ok", "mypy": "ok", "ruff": "ok", "notes": "Knowledge" },
+    "T04": { "module": "M3", "status": "done", "pytest": "ok", "mypy": "ok", "ruff": "ok", "notes": "Orchestration" },
+    "T05": { "module": "M6", "status": "done", "pytest": "ok", "mypy": "ok", "ruff": "ok", "notes": "Insufficient" },
+    "T06": { "module": "M4", "status": "done", "pytest": "ok", "mypy": "ok", "ruff": "ok", "notes": "Generation" },
+    "T07": { "module": "M1", "status": "done", "pytest": "ok", "mypy": "ok", "ruff": "ok", "notes": "Web" },
+    "T08": { "module": "integration", "status": "done", "pytest": "ok", "mypy": "ok", "ruff": "ok", "notes": "Four dialog forms" }
+  }
+}

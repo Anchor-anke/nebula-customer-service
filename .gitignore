@@ -1,0 +1,21 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Data (keep demo data, exclude sessions)
+data/sessions/
+data/archive/
+
+# Misc
+*.log
+.DS_Store
